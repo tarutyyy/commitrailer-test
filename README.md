@@ -3,3 +3,4 @@
 commiTrailer が Activity トレーラーを読めるか確かめるための試験用リポジトリ。
 
 - learning 1
+- learning 2
