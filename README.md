@@ -13,3 +13,4 @@ commiTrailer が Activity トレーラーを読めるか確かめるための試
 - life 2
 - routine 1
 - storage 1
+- storage 2
