@@ -11,3 +11,4 @@ commiTrailer が Activity トレーラーを読めるか確かめるための試
 - development 3
 - life 1
 - life 2
+- routine 1
