@@ -7,3 +7,4 @@ commiTrailer が Activity トレーラーを読めるか確かめるための試
 - learning 3
 - learning 4
 - development 1
+- development 2
