@@ -5,3 +5,4 @@ commiTrailer が Activity トレーラーを読めるか確かめるための試
 - learning 1
 - learning 2
 - learning 3
+- learning 4
